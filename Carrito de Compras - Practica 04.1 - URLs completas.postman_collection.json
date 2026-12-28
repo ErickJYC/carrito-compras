@@ -1,0 +1,3815 @@
+{
+  "info": {
+    "_postman_id": "bfbd8ef9-f2be-4198-b3b8-a9ad19fd0d69",
+    "name": "Carrito de Compras - Practica 04.1 - URLs completas",
+    "description": "Colección P1-P19 con URLs absolutas. Si P1 y P2 ya se realizaron, iniciar en P3. Los IDs de los cinco carritos en las URLs se prepararon como 1, 2, 3, 4 y 5, correspondientes a una H2 sin carritos previos. Confirmar los IDs generados en P12 y ajustar las URLs posteriores si son diferentes. P20 se ejecuta en H2.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60807238",
+    "_collection_link": "https://go.postman.co/collection/60807238-bfbd8ef9-f2be-4198-b3b8-a9ad19fd0d69?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "P1 - Registrar cinco clientes (ya ejecutada)",
+      "item": [
+        {
+          "name": "Registrar cliente 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"identificacion\": \"0000000001\", \"nombres\": \"Ana María\", \"apellidos\": \"Torres\", \"correo\": \"ana@example.com\", \"direccion\": \"Cuenca - El Centro\", \"telefono\": \"0900000001\"}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacion\": \"0000000001\",\n  \"nombres\": \"Ana María\",\n  \"apellidos\": \"Torres\",\n  \"correo\": \"ana@example.com\",\n  \"direccion\": \"Cuenca - El Centro\",\n  \"telefono\": \"0900000001\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente"
+              ]
+            },
+            "description": "Ya ejecutada: no repetir si los clientes siguen en H2."
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar cliente 2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"identificacion\": \"0000000002\", \"nombres\": \"Anabel\", \"apellidos\": \"López\", \"correo\": \"anabel@example.com\", \"direccion\": \"Cuenca - El Vergel\", \"telefono\": \"0900000002\"}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacion\": \"0000000002\",\n  \"nombres\": \"Anabel\",\n  \"apellidos\": \"López\",\n  \"correo\": \"anabel@example.com\",\n  \"direccion\": \"Cuenca - El Vergel\",\n  \"telefono\": \"0900000002\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente"
+              ]
+            },
+            "description": "Ya ejecutada: no repetir si los clientes siguen en H2."
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar cliente 3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"identificacion\": \"0000000003\", \"nombres\": \"Carlos\", \"apellidos\": \"Andrade\", \"correo\": \"carlos@example.com\", \"direccion\": \"Cuenca - Totoracocha\", \"telefono\": \"0900000003\"}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacion\": \"0000000003\",\n  \"nombres\": \"Carlos\",\n  \"apellidos\": \"Andrade\",\n  \"correo\": \"carlos@example.com\",\n  \"direccion\": \"Cuenca - Totoracocha\",\n  \"telefono\": \"0900000003\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente"
+              ]
+            },
+            "description": "Ya ejecutada: no repetir si los clientes siguen en H2."
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar cliente 4",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"identificacion\": \"0000000004\", \"nombres\": \"Luis\", \"apellidos\": \"Torres\", \"correo\": \"luis@example.com\", \"direccion\": \"Cuenca - Monay\", \"telefono\": \"0900000004\"}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacion\": \"0000000004\",\n  \"nombres\": \"Luis\",\n  \"apellidos\": \"Torres\",\n  \"correo\": \"luis@example.com\",\n  \"direccion\": \"Cuenca - Monay\",\n  \"telefono\": \"0900000004\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente"
+              ]
+            },
+            "description": "Ya ejecutada: no repetir si los clientes siguen en H2."
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar cliente 5",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"identificacion\": \"0000000005\", \"nombres\": \"Sofía\", \"apellidos\": \"Méndez\", \"correo\": \"sofia@example.com\", \"direccion\": \"Cuenca - Misicata\", \"telefono\": \"0900000005\"}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacion\": \"0000000005\",\n  \"nombres\": \"Sofía\",\n  \"apellidos\": \"Méndez\",\n  \"correo\": \"sofia@example.com\",\n  \"direccion\": \"Cuenca - Misicata\",\n  \"telefono\": \"0900000005\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente"
+              ]
+            },
+            "description": "Ya ejecutada: no repetir si los clientes siguen en H2."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P2 - Actualizar dos clientes (ya ejecutada)",
+      "item": [
+        {
+          "name": "Actualizar cliente 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 204\", function () { pm.response.to.have.status(204); });",
+                  "pm.test(\"Sin cuerpo de respuesta\", function () { pm.expect(pm.response.text()).to.eql(\"\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombres\": \"Ana María\",\n  \"apellidos\": \"Torres\",\n  \"correo\": \"ana.torres@example.com\",\n  \"direccion\": \"Cuenca - Remigio Crespo\",\n  \"telefono\": \"0900000011\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente/0000000001",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente",
+                "0000000001"
+              ]
+            },
+            "description": "Ya ejecutada: no repetir para conservar la evidencia original."
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar cliente 3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 204\", function () { pm.response.to.have.status(204); });",
+                  "pm.test(\"Sin cuerpo de respuesta\", function () { pm.expect(pm.response.text()).to.eql(\"\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombres\": \"Carlos\",\n  \"apellidos\": \"Andrade\",\n  \"correo\": \"carlos.andrade@example.com\",\n  \"direccion\": \"Cuenca - Yanuncay\",\n  \"telefono\": \"0900000013\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente/0000000003",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente",
+                "0000000003"
+              ]
+            },
+            "description": "Ya ejecutada: no repetir para conservar la evidencia original."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P3 - Consultar dos clientes",
+      "item": [
+        {
+          "name": "Consultar cliente 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"identificacion\": \"0000000001\", \"nombres\": \"Ana María\", \"apellidos\": \"Torres\", \"correo\": \"ana.torres@example.com\", \"direccion\": \"Cuenca - Remigio Crespo\", \"telefono\": \"0900000011\"}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente/0000000001",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente",
+                "0000000001"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar cliente 3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"identificacion\": \"0000000003\", \"nombres\": \"Carlos\", \"apellidos\": \"Andrade\", \"correo\": \"carlos.andrade@example.com\", \"direccion\": \"Cuenca - Yanuncay\", \"telefono\": \"0900000013\"}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente/0000000003",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente",
+                "0000000003"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P4 - Listar clientes",
+      "item": [
+        {
+          "name": "Listar clientes",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"identificacion\"]).sort()).to.deep.eql([\"0000000001\", \"0000000002\", \"0000000003\", \"0000000004\", \"0000000005\"]); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P5 - Búsquedas parciales de clientes",
+      "item": [
+        {
+          "name": "Buscar por nombres Ana",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"identificacion\"]).sort()).to.deep.eql([\"0000000001\", \"0000000002\"]); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente/buscar?texto=Ana",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente",
+                "buscar"
+              ],
+              "query": [
+                {
+                  "key": "texto",
+                  "value": "Ana"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Buscar por apellidos Torres",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"identificacion\"]).sort()).to.deep.eql([\"0000000001\", \"0000000004\"]); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente/buscar?texto=Torres",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente",
+                "buscar"
+              ],
+              "query": [
+                {
+                  "key": "texto",
+                  "value": "Torres"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P6 - Registrar diez productos",
+      "item": [
+        {
+          "name": "Registrar P001 Laptop Lenovo",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P001\", \"nombre\": \"Laptop Lenovo\", \"descripcion\": \"Computador portátil\", \"precio\": 850.0, \"cantidadDisponible\": 15}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P001\",\n  \"nombre\": \"Laptop Lenovo\",\n  \"descripcion\": \"Computador portátil\",\n  \"precio\": 850.0,\n  \"cantidadDisponible\": 15\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar P002 Laptop HP",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P002\", \"nombre\": \"Laptop HP\", \"descripcion\": \"Computador portátil\", \"precio\": 950.0, \"cantidadDisponible\": 10}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P002\",\n  \"nombre\": \"Laptop HP\",\n  \"descripcion\": \"Computador portátil\",\n  \"precio\": 950.0,\n  \"cantidadDisponible\": 10\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar P003 Mouse inalámbrico",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P003\", \"nombre\": \"Mouse inalámbrico\", \"descripcion\": \"Mouse inalámbrico USB\", \"precio\": 25.0, \"cantidadDisponible\": 45}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P003\",\n  \"nombre\": \"Mouse inalámbrico\",\n  \"descripcion\": \"Mouse inalámbrico USB\",\n  \"precio\": 25.0,\n  \"cantidadDisponible\": 45\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar P004 Mouse USB",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P004\", \"nombre\": \"Mouse USB\", \"descripcion\": \"Mouse con cable\", \"precio\": 12.0, \"cantidadDisponible\": 80}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P004\",\n  \"nombre\": \"Mouse USB\",\n  \"descripcion\": \"Mouse con cable\",\n  \"precio\": 12.0,\n  \"cantidadDisponible\": 80\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar P005 Teclado mecánico",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P005\", \"nombre\": \"Teclado mecánico\", \"descripcion\": \"Teclado para computador\", \"precio\": 65.0, \"cantidadDisponible\": 30}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P005\",\n  \"nombre\": \"Teclado mecánico\",\n  \"descripcion\": \"Teclado para computador\",\n  \"precio\": 65.0,\n  \"cantidadDisponible\": 30\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar P006 Monitor 24 pulgadas",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P006\", \"nombre\": \"Monitor 24 pulgadas\", \"descripcion\": \"Monitor para computador\", \"precio\": 180.0, \"cantidadDisponible\": 20}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P006\",\n  \"nombre\": \"Monitor 24 pulgadas\",\n  \"descripcion\": \"Monitor para computador\",\n  \"precio\": 180.0,\n  \"cantidadDisponible\": 20\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar P007 Audífonos",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P007\", \"nombre\": \"Audífonos\", \"descripcion\": \"Audífonos con micrófono\", \"precio\": 40.0, \"cantidadDisponible\": 35}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P007\",\n  \"nombre\": \"Audífonos\",\n  \"descripcion\": \"Audífonos con micrófono\",\n  \"precio\": 40.0,\n  \"cantidadDisponible\": 35\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar P008 Webcam",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P008\", \"nombre\": \"Webcam\", \"descripcion\": \"Cámara web HD\", \"precio\": 55.0, \"cantidadDisponible\": 18}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P008\",\n  \"nombre\": \"Webcam\",\n  \"descripcion\": \"Cámara web HD\",\n  \"precio\": 55.0,\n  \"cantidadDisponible\": 18\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar P009 SSD 1 TB",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P009\", \"nombre\": \"SSD 1 TB\", \"descripcion\": \"Unidad de almacenamiento\", \"precio\": 110.0, \"cantidadDisponible\": 25}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P009\",\n  \"nombre\": \"SSD 1 TB\",\n  \"descripcion\": \"Unidad de almacenamiento\",\n  \"precio\": 110.0,\n  \"cantidadDisponible\": 25\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Registrar P010 Cable HDMI",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P010\", \"nombre\": \"Cable HDMI\", \"descripcion\": \"Cable de video\", \"precio\": 8.0, \"cantidadDisponible\": 100}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P010\",\n  \"nombre\": \"Cable HDMI\",\n  \"descripcion\": \"Cable de video\",\n  \"precio\": 8.0,\n  \"cantidadDisponible\": 100\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P7 - Actualizar dos productos",
+      "item": [
+        {
+          "name": "Actualizar precio y cantidad P001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 204\", function () { pm.response.to.have.status(204); });",
+                  "pm.test(\"Sin cuerpo de respuesta\", function () { pm.expect(pm.response.text()).to.eql(\"\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Laptop Lenovo\",\n  \"descripcion\": \"Computador portátil\",\n  \"precio\": 799.99,\n  \"cantidadDisponible\": 12\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto/P001",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto",
+                "P001"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar precio y cantidad P003",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 204\", function () { pm.response.to.have.status(204); });",
+                  "pm.test(\"Sin cuerpo de respuesta\", function () { pm.expect(pm.response.text()).to.eql(\"\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Mouse inalámbrico\",\n  \"descripcion\": \"Mouse inalámbrico USB\",\n  \"precio\": 29.5,\n  \"cantidadDisponible\": 50\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto/P003",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto",
+                "P003"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P8 - Consultar dos productos",
+      "item": [
+        {
+          "name": "Consultar P001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P001\", \"nombre\": \"Laptop Lenovo\", \"descripcion\": \"Computador portátil\", \"precio\": 799.99, \"cantidadDisponible\": 12}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto/P001",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto",
+                "P001"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar P003",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P003\", \"nombre\": \"Mouse inalámbrico\", \"descripcion\": \"Mouse inalámbrico USB\", \"precio\": 29.5, \"cantidadDisponible\": 50}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto/P003",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto",
+                "P003"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P9 - Listar productos",
+      "item": [
+        {
+          "name": "Listar catálogo",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"codigo\"]).sort()).to.deep.eql([\"P001\", \"P002\", \"P003\", \"P004\", \"P005\", \"P006\", \"P007\", \"P008\", \"P009\", \"P010\"]); });",
+                  "  pm.test(\"Información completa de cada producto\", function () { const expected = [{\"codigo\": \"P001\", \"nombre\": \"Laptop Lenovo\", \"descripcion\": \"Computador portátil\", \"precio\": 799.99, \"cantidadDisponible\": 12}, {\"codigo\": \"P002\", \"nombre\": \"Laptop HP\", \"descripcion\": \"Computador portátil\", \"precio\": 950.0, \"cantidadDisponible\": 10}, {\"codigo\": \"P003\", \"nombre\": \"Mouse inalámbrico\", \"descripcion\": \"Mouse inalámbrico USB\", \"precio\": 29.5, \"cantidadDisponible\": 50}, {\"codigo\": \"P004\", \"nombre\": \"Mouse USB\", \"descripcion\": \"Mouse con cable\", \"precio\": 12.0, \"cantidadDisponible\": 80}, {\"codigo\": \"P005\", \"nombre\": \"Teclado mecánico\", \"descripcion\": \"Teclado para computador\", \"precio\": 65.0, \"cantidadDisponible\": 30}, {\"codigo\": \"P006\", \"nombre\": \"Monitor 24 pulgadas\", \"descripcion\": \"Monitor para computador\", \"precio\": 180.0, \"cantidadDisponible\": 20}, {\"codigo\": \"P007\", \"nombre\": \"Audífonos\", \"descripcion\": \"Audífonos con micrófono\", \"precio\": 40.0, \"cantidadDisponible\": 35}, {\"codigo\": \"P008\", \"nombre\": \"Webcam\", \"descripcion\": \"Cámara web HD\", \"precio\": 55.0, \"cantidadDisponible\": 18}, {\"codigo\": \"P009\", \"nombre\": \"SSD 1 TB\", \"descripcion\": \"Unidad de almacenamiento\", \"precio\": 110.0, \"cantidadDisponible\": 25}, {\"codigo\": \"P010\", \"nombre\": \"Cable HDMI\", \"descripcion\": \"Cable de video\", \"precio\": 8.0, \"cantidadDisponible\": 100}]; expected.forEach(p => pm.expect(data.find(x => x.codigo === p.codigo)).to.deep.eql(p)); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P10 - Búsqueda parcial de productos",
+      "item": [
+        {
+          "name": "Buscar Laptop",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"codigo\"]).sort()).to.deep.eql([\"P001\", \"P002\"]); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto/buscar?nombre=Laptop",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto",
+                "buscar"
+              ],
+              "query": [
+                {
+                  "key": "nombre",
+                  "value": "Laptop"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Buscar Mouse",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"codigo\"]).sort()).to.deep.eql([\"P003\", \"P004\"]); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto/buscar?nombre=Mouse",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto",
+                "buscar"
+              ],
+              "query": [
+                {
+                  "key": "nombre",
+                  "value": "Mouse"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P11 - Rangos de precios",
+      "item": [
+        {
+          "name": "Precio entre 10 y 60",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"codigo\"]).sort()).to.deep.eql([\"P003\", \"P004\", \"P007\", \"P008\"]); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto/precio?minimo=10&maximo=60",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto",
+                "precio"
+              ],
+              "query": [
+                {
+                  "key": "minimo",
+                  "value": "10"
+                },
+                {
+                  "key": "maximo",
+                  "value": "60"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Precio entre 100 y 200",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"codigo\"]).sort()).to.deep.eql([\"P006\", \"P009\"]); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto/precio?minimo=100&maximo=200",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto",
+                "precio"
+              ],
+              "query": [
+                {
+                  "key": "minimo",
+                  "value": "100"
+                },
+                {
+                  "key": "maximo",
+                  "value": "200"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P12 - Crear cinco carritos",
+      "item": [
+        {
+          "name": "Crear carrito 1 para cliente 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"ID generado\", function () { pm.expect(Number.isInteger(data.id)).to.eql(true); });",
+                  "  pm.test(\"Cliente correcto\", function () { pm.expect(data.cliente).to.deep.eql({\"identificacion\": \"0000000001\", \"nombres\": \"Ana María\", \"apellidos\": \"Torres\", \"correo\": \"ana.torres@example.com\", \"direccion\": \"Cuenca - Remigio Crespo\", \"telefono\": \"0900000011\"}); });",
+                  "  pm.test(\"Fecha de creación presente\", function () { pm.expect(data.fechaCreacion).to.be.a(\"string\").and.not.be.empty; });",
+                  "  if (Number.isInteger(data.id)) { pm.collectionVariables.set(\"carrito1\", String(data.id)); }",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"clienteIdentificacion\": \"0000000001\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito"
+              ]
+            },
+            "description": "Guarda automáticamente el ID devuelto en la variable carrito1."
+          },
+          "response": []
+        },
+        {
+          "name": "Crear carrito 2 para cliente 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"ID generado\", function () { pm.expect(Number.isInteger(data.id)).to.eql(true); });",
+                  "  pm.test(\"Cliente correcto\", function () { pm.expect(data.cliente).to.deep.eql({\"identificacion\": \"0000000001\", \"nombres\": \"Ana María\", \"apellidos\": \"Torres\", \"correo\": \"ana.torres@example.com\", \"direccion\": \"Cuenca - Remigio Crespo\", \"telefono\": \"0900000011\"}); });",
+                  "  pm.test(\"Fecha de creación presente\", function () { pm.expect(data.fechaCreacion).to.be.a(\"string\").and.not.be.empty; });",
+                  "  if (Number.isInteger(data.id)) { pm.collectionVariables.set(\"carrito2\", String(data.id)); }",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"clienteIdentificacion\": \"0000000001\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito"
+              ]
+            },
+            "description": "Guarda automáticamente el ID devuelto en la variable carrito2."
+          },
+          "response": []
+        },
+        {
+          "name": "Crear carrito 3 para cliente 2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"ID generado\", function () { pm.expect(Number.isInteger(data.id)).to.eql(true); });",
+                  "  pm.test(\"Cliente correcto\", function () { pm.expect(data.cliente).to.deep.eql({\"identificacion\": \"0000000002\", \"nombres\": \"Anabel\", \"apellidos\": \"López\", \"correo\": \"anabel@example.com\", \"direccion\": \"Cuenca - El Vergel\", \"telefono\": \"0900000002\"}); });",
+                  "  pm.test(\"Fecha de creación presente\", function () { pm.expect(data.fechaCreacion).to.be.a(\"string\").and.not.be.empty; });",
+                  "  if (Number.isInteger(data.id)) { pm.collectionVariables.set(\"carrito3\", String(data.id)); }",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"clienteIdentificacion\": \"0000000002\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito"
+              ]
+            },
+            "description": "Guarda automáticamente el ID devuelto en la variable carrito3."
+          },
+          "response": []
+        },
+        {
+          "name": "Crear carrito 4 para cliente 3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"ID generado\", function () { pm.expect(Number.isInteger(data.id)).to.eql(true); });",
+                  "  pm.test(\"Cliente correcto\", function () { pm.expect(data.cliente).to.deep.eql({\"identificacion\": \"0000000003\", \"nombres\": \"Carlos\", \"apellidos\": \"Andrade\", \"correo\": \"carlos.andrade@example.com\", \"direccion\": \"Cuenca - Yanuncay\", \"telefono\": \"0900000013\"}); });",
+                  "  pm.test(\"Fecha de creación presente\", function () { pm.expect(data.fechaCreacion).to.be.a(\"string\").and.not.be.empty; });",
+                  "  if (Number.isInteger(data.id)) { pm.collectionVariables.set(\"carrito4\", String(data.id)); }",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"clienteIdentificacion\": \"0000000003\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito"
+              ]
+            },
+            "description": "Guarda automáticamente el ID devuelto en la variable carrito4."
+          },
+          "response": []
+        },
+        {
+          "name": "Crear carrito 5 para cliente 3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"ID generado\", function () { pm.expect(Number.isInteger(data.id)).to.eql(true); });",
+                  "  pm.test(\"Cliente correcto\", function () { pm.expect(data.cliente).to.deep.eql({\"identificacion\": \"0000000003\", \"nombres\": \"Carlos\", \"apellidos\": \"Andrade\", \"correo\": \"carlos.andrade@example.com\", \"direccion\": \"Cuenca - Yanuncay\", \"telefono\": \"0900000013\"}); });",
+                  "  pm.test(\"Fecha de creación presente\", function () { pm.expect(data.fechaCreacion).to.be.a(\"string\").and.not.be.empty; });",
+                  "  if (Number.isInteger(data.id)) { pm.collectionVariables.set(\"carrito5\", String(data.id)); }",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"clienteIdentificacion\": \"0000000003\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito"
+              ]
+            },
+            "description": "Guarda automáticamente el ID devuelto en la variable carrito5."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P13 - Agregar tres productos por carrito",
+      "item": [
+        {
+          "name": "Carrito 1 agregar P001 x2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P001\", \"nombre\": \"Laptop Lenovo\", \"precioUnitario\": 799.99, \"cantidad\": 2}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P001\",\n  \"cantidad\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/1/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "1",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 1. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 1 agregar P003 x4",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P003\", \"nombre\": \"Mouse inalámbrico\", \"precioUnitario\": 29.5, \"cantidad\": 4}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P003\",\n  \"cantidad\": 4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/1/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "1",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 1. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 1 agregar P005 x1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P005\", \"nombre\": \"Teclado mecánico\", \"precioUnitario\": 65.0, \"cantidad\": 1}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P005\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/1/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "1",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 1. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 2 agregar P001 x1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P001\", \"nombre\": \"Laptop Lenovo\", \"precioUnitario\": 799.99, \"cantidad\": 1}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P001\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/2/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "2",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 2. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 2 agregar P004 x2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P004\", \"nombre\": \"Mouse USB\", \"precioUnitario\": 12.0, \"cantidad\": 2}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P004\",\n  \"cantidad\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/2/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "2",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 2. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 2 agregar P006 x1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P006\", \"nombre\": \"Monitor 24 pulgadas\", \"precioUnitario\": 180.0, \"cantidad\": 1}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P006\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/2/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "2",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 2. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 3 agregar P002 x1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P002\", \"nombre\": \"Laptop HP\", \"precioUnitario\": 950.0, \"cantidad\": 1}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/3/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "3",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 3. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 3 agregar P007 x2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P007\", \"nombre\": \"Audífonos\", \"precioUnitario\": 40.0, \"cantidad\": 2}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P007\",\n  \"cantidad\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/3/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "3",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 3. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 3 agregar P008 x1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P008\", \"nombre\": \"Webcam\", \"precioUnitario\": 55.0, \"cantidad\": 1}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P008\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/3/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "3",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 3. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 4 agregar P003 x3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P003\", \"nombre\": \"Mouse inalámbrico\", \"precioUnitario\": 29.5, \"cantidad\": 3}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P003\",\n  \"cantidad\": 3\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/4/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "4",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 4. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 4 agregar P009 x1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P009\", \"nombre\": \"SSD 1 TB\", \"precioUnitario\": 110.0, \"cantidad\": 1}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P009\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/4/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "4",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 4. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 4 agregar P010 x5",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P010\", \"nombre\": \"Cable HDMI\", \"precioUnitario\": 8.0, \"cantidad\": 5}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P010\",\n  \"cantidad\": 5\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/4/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "4",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 4. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 5 agregar P005 x2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P005\", \"nombre\": \"Teclado mecánico\", \"precioUnitario\": 65.0, \"cantidad\": 2}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P005\",\n  \"cantidad\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/5/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "5",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 5. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 5 agregar P006 x1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P006\", \"nombre\": \"Monitor 24 pulgadas\", \"precioUnitario\": 180.0, \"cantidad\": 1}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P006\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/5/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "5",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 5. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito 5 agregar P010 x3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 201\", function () { pm.response.to.have.status(201); });",
+                  "if (pm.response.code === 201) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Datos esperados\", function () { pm.expect(data).to.deep.eql({\"codigo\": \"P010\", \"nombre\": \"Cable HDMI\", \"precioUnitario\": 8.0, \"cantidad\": 3}); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"productoCodigo\": \"P010\",\n  \"cantidad\": 3\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/5/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "5",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 5. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P14 - Actualizar cantidad sin afectar otro carrito",
+      "item": [
+        {
+          "name": "Cambiar P001 del carrito 1 a 6 unidades",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 204\", function () { pm.response.to.have.status(204); });",
+                  "pm.test(\"Sin cuerpo de respuesta\", function () { pm.expect(pm.response.text()).to.eql(\"\"); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"cantidad\": 6\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/1/productos/P001",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "1",
+                "productos",
+                "P001"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 1. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Comprobar P001 en carrito 1: 6 unidades",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Cantidad aislada por carrito\", function () { pm.expect(data.find(x => x.codigo === \"P001\").cantidad).to.eql(6); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/1/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "1",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 1. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Comprobar P001 en carrito 2: 1 unidades",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Cantidad aislada por carrito\", function () { pm.expect(data.find(x => x.codigo === \"P001\").cantidad).to.eql(1); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/2/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "2",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 2. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P15 - Listar carritos",
+      "item": [
+        {
+          "name": "Listar cinco carritos",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Cinco carritos\", function () { pm.expect(data).to.have.lengthOf(5); });",
+                  "  pm.test(\"IDs correctos\", function () { pm.expect(data.map(x => x.id).sort((a,b) => a-b)).to.deep.eql([Number(pm.collectionVariables.get(\"carrito1\")),Number(pm.collectionVariables.get(\"carrito2\")),Number(pm.collectionVariables.get(\"carrito3\")),Number(pm.collectionVariables.get(\"carrito4\")),Number(pm.collectionVariables.get(\"carrito5\"))].sort((a,b) => a-b)); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P16 - Carritos por cliente",
+      "item": [
+        {
+          "name": "Consultar carritos de cliente 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Carritos del cliente\", function () { pm.expect(data.map(x => x.id).sort((a,b) => a-b)).to.deep.eql([Number(pm.collectionVariables.get(\"carrito1\")),Number(pm.collectionVariables.get(\"carrito2\"))].sort((a,b) => a-b)); });",
+                  "  pm.test(\"Cliente correcto\", function () { data.forEach(x => pm.expect(x.cliente.identificacion).to.eql(\"0000000001\")); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/cliente/0000000001",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "cliente",
+                "0000000001"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar carritos de cliente 2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Carritos del cliente\", function () { pm.expect(data.map(x => x.id).sort((a,b) => a-b)).to.deep.eql([Number(pm.collectionVariables.get(\"carrito3\"))].sort((a,b) => a-b)); });",
+                  "  pm.test(\"Cliente correcto\", function () { data.forEach(x => pm.expect(x.cliente.identificacion).to.eql(\"0000000002\")); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/cliente/0000000002",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "cliente",
+                "0000000002"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar carritos de cliente 3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Carritos del cliente\", function () { pm.expect(data.map(x => x.id).sort((a,b) => a-b)).to.deep.eql([Number(pm.collectionVariables.get(\"carrito4\")),Number(pm.collectionVariables.get(\"carrito5\"))].sort((a,b) => a-b)); });",
+                  "  pm.test(\"Cliente correcto\", function () { data.forEach(x => pm.expect(x.cliente.identificacion).to.eql(\"0000000003\")); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/cliente/0000000003",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "cliente",
+                "0000000003"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar carritos de cliente 4",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Carritos del cliente\", function () { pm.expect(data.map(x => x.id).sort((a,b) => a-b)).to.deep.eql([].sort((a,b) => a-b)); });",
+                  "  pm.test(\"Cliente correcto\", function () { data.forEach(x => pm.expect(x.cliente.identificacion).to.eql(\"0000000004\")); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/cliente/0000000004",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "cliente",
+                "0000000004"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar carritos de cliente 5",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Carritos del cliente\", function () { pm.expect(data.map(x => x.id).sort((a,b) => a-b)).to.deep.eql([].sort((a,b) => a-b)); });",
+                  "  pm.test(\"Cliente correcto\", function () { data.forEach(x => pm.expect(x.cliente.identificacion).to.eql(\"0000000005\")); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/cliente/0000000005",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "cliente",
+                "0000000005"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P17 - Consultar cada carrito",
+      "item": [
+        {
+          "name": "Consultar carrito 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Cliente correcto\", function () { pm.expect(data.cliente).to.deep.eql({\"identificacion\": \"0000000001\", \"nombres\": \"Ana María\", \"apellidos\": \"Torres\", \"correo\": \"ana.torres@example.com\", \"direccion\": \"Cuenca - Remigio Crespo\", \"telefono\": \"0900000011\"}); });",
+                  "  pm.test(\"Fecha de creación presente\", function () { pm.expect(data.fechaCreacion).to.be.a(\"string\").and.not.be.empty; });",
+                  "  pm.test(\"Identificador correcto\", function () { pm.expect(data.id).to.eql(Number(pm.collectionVariables.get(\"carrito1\"))); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "1"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 1. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar carrito 2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Cliente correcto\", function () { pm.expect(data.cliente).to.deep.eql({\"identificacion\": \"0000000001\", \"nombres\": \"Ana María\", \"apellidos\": \"Torres\", \"correo\": \"ana.torres@example.com\", \"direccion\": \"Cuenca - Remigio Crespo\", \"telefono\": \"0900000011\"}); });",
+                  "  pm.test(\"Fecha de creación presente\", function () { pm.expect(data.fechaCreacion).to.be.a(\"string\").and.not.be.empty; });",
+                  "  pm.test(\"Identificador correcto\", function () { pm.expect(data.id).to.eql(Number(pm.collectionVariables.get(\"carrito2\"))); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "2"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 2. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar carrito 3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Cliente correcto\", function () { pm.expect(data.cliente).to.deep.eql({\"identificacion\": \"0000000002\", \"nombres\": \"Anabel\", \"apellidos\": \"López\", \"correo\": \"anabel@example.com\", \"direccion\": \"Cuenca - El Vergel\", \"telefono\": \"0900000002\"}); });",
+                  "  pm.test(\"Fecha de creación presente\", function () { pm.expect(data.fechaCreacion).to.be.a(\"string\").and.not.be.empty; });",
+                  "  pm.test(\"Identificador correcto\", function () { pm.expect(data.id).to.eql(Number(pm.collectionVariables.get(\"carrito3\"))); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "3"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 3. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar carrito 4",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Cliente correcto\", function () { pm.expect(data.cliente).to.deep.eql({\"identificacion\": \"0000000003\", \"nombres\": \"Carlos\", \"apellidos\": \"Andrade\", \"correo\": \"carlos.andrade@example.com\", \"direccion\": \"Cuenca - Yanuncay\", \"telefono\": \"0900000013\"}); });",
+                  "  pm.test(\"Fecha de creación presente\", function () { pm.expect(data.fechaCreacion).to.be.a(\"string\").and.not.be.empty; });",
+                  "  pm.test(\"Identificador correcto\", function () { pm.expect(data.id).to.eql(Number(pm.collectionVariables.get(\"carrito4\"))); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/4",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "4"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 4. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar carrito 5",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Cliente correcto\", function () { pm.expect(data.cliente).to.deep.eql({\"identificacion\": \"0000000003\", \"nombres\": \"Carlos\", \"apellidos\": \"Andrade\", \"correo\": \"carlos.andrade@example.com\", \"direccion\": \"Cuenca - Yanuncay\", \"telefono\": \"0900000013\"}); });",
+                  "  pm.test(\"Fecha de creación presente\", function () { pm.expect(data.fechaCreacion).to.be.a(\"string\").and.not.be.empty; });",
+                  "  pm.test(\"Identificador correcto\", function () { pm.expect(data.id).to.eql(Number(pm.collectionVariables.get(\"carrito5\"))); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "5"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 5. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P18 - Productos de cada carrito",
+      "item": [
+        {
+          "name": "Consultar productos de carrito 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"codigo\"]).sort()).to.deep.eql([\"P001\", \"P003\", \"P005\"]); });",
+                  "  pm.test(\"Información completa y cantidades\", function () { const expected = [{\"codigo\": \"P001\", \"nombre\": \"Laptop Lenovo\", \"precioUnitario\": 799.99, \"cantidad\": 6}, {\"codigo\": \"P003\", \"nombre\": \"Mouse inalámbrico\", \"precioUnitario\": 29.5, \"cantidad\": 4}, {\"codigo\": \"P005\", \"nombre\": \"Teclado mecánico\", \"precioUnitario\": 65.0, \"cantidad\": 1}]; expected.forEach(p => pm.expect(data.find(x => x.codigo === p.codigo)).to.deep.eql(p)); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/1/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "1",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 1. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar productos de carrito 2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"codigo\"]).sort()).to.deep.eql([\"P001\", \"P004\", \"P006\"]); });",
+                  "  pm.test(\"Información completa y cantidades\", function () { const expected = [{\"codigo\": \"P001\", \"nombre\": \"Laptop Lenovo\", \"precioUnitario\": 799.99, \"cantidad\": 1}, {\"codigo\": \"P004\", \"nombre\": \"Mouse USB\", \"precioUnitario\": 12.0, \"cantidad\": 2}, {\"codigo\": \"P006\", \"nombre\": \"Monitor 24 pulgadas\", \"precioUnitario\": 180.0, \"cantidad\": 1}]; expected.forEach(p => pm.expect(data.find(x => x.codigo === p.codigo)).to.deep.eql(p)); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/2/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "2",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 2. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar productos de carrito 3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"codigo\"]).sort()).to.deep.eql([\"P002\", \"P007\", \"P008\"]); });",
+                  "  pm.test(\"Información completa y cantidades\", function () { const expected = [{\"codigo\": \"P002\", \"nombre\": \"Laptop HP\", \"precioUnitario\": 950.0, \"cantidad\": 1}, {\"codigo\": \"P007\", \"nombre\": \"Audífonos\", \"precioUnitario\": 40.0, \"cantidad\": 2}, {\"codigo\": \"P008\", \"nombre\": \"Webcam\", \"precioUnitario\": 55.0, \"cantidad\": 1}]; expected.forEach(p => pm.expect(data.find(x => x.codigo === p.codigo)).to.deep.eql(p)); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/3/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "3",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 3. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar productos de carrito 4",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"codigo\"]).sort()).to.deep.eql([\"P003\", \"P009\", \"P010\"]); });",
+                  "  pm.test(\"Información completa y cantidades\", function () { const expected = [{\"codigo\": \"P003\", \"nombre\": \"Mouse inalámbrico\", \"precioUnitario\": 29.5, \"cantidad\": 3}, {\"codigo\": \"P009\", \"nombre\": \"SSD 1 TB\", \"precioUnitario\": 110.0, \"cantidad\": 1}, {\"codigo\": \"P010\", \"nombre\": \"Cable HDMI\", \"precioUnitario\": 8.0, \"cantidad\": 5}]; expected.forEach(p => pm.expect(data.find(x => x.codigo === p.codigo)).to.deep.eql(p)); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/4/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "4",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 4. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        },
+        {
+          "name": "Consultar productos de carrito 5",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json();",
+                  "  pm.test(\"Coincidencias exactas\", function () { pm.expect(data.map(x => x[\"codigo\"]).sort()).to.deep.eql([\"P005\", \"P006\", \"P010\"]); });",
+                  "  pm.test(\"Información completa y cantidades\", function () { const expected = [{\"codigo\": \"P005\", \"nombre\": \"Teclado mecánico\", \"precioUnitario\": 65.0, \"cantidad\": 2}, {\"codigo\": \"P006\", \"nombre\": \"Monitor 24 pulgadas\", \"precioUnitario\": 180.0, \"cantidad\": 1}, {\"codigo\": \"P010\", \"nombre\": \"Cable HDMI\", \"precioUnitario\": 8.0, \"cantidad\": 3}]; expected.forEach(p => pm.expect(data.find(x => x.codigo === p.codigo)).to.deep.eql(p)); });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/5/productos",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "5",
+                "productos"
+              ]
+            },
+            "description": "URL directa preparada con el ID esperado 5. Si P12 devolvió otro ID para ese carrito, sustituirlo aquí."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P19 - Recursos inexistentes",
+      "item": [
+        {
+          "name": "Cliente inexistente",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 404\", function () { pm.response.to.have.status(404); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/cliente/9999999999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "cliente",
+                "9999999999"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Producto inexistente",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 404\", function () { pm.response.to.have.status(404); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/producto/P999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "producto",
+                "P999"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Carrito inexistente",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 404\", function () { pm.response.to.have.status(404); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/carrito/999999",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "v1",
+                "carrito",
+                "999999"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "carrito1",
+      "value": ""
+    },
+    {
+      "key": "carrito2",
+      "value": ""
+    },
+    {
+      "key": "carrito3",
+      "value": ""
+    },
+    {
+      "key": "carrito4",
+      "value": ""
+    },
+    {
+      "key": "carrito5",
+      "value": ""
+    }
+  ]
+}
